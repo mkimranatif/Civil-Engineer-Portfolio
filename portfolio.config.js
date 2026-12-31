@@ -11,7 +11,7 @@ window.PORTFOLIO = {
   email: 'mdmusfiqurrkhan@gmail.com',
   phones: ['+880 1517 124424', '+880 1936 986685'],
   accent: '#ed2444',
-  portrait: '/src/assets/images/musfiqur_studio_portrait_1798662954773.jpg',
+  portrait: './assets/musfiqur_portrait.jpg',
   alternatePortrait: '',
   links: {
     portfolio: '',
@@ -22,7 +22,7 @@ window.PORTFOLIO = {
     whatsapp: 'https://wa.me/8801517124424',
     instagram: ''
   },
-  resume: 'assets/aistudio/Md_Musfiqur_Rahman_Khan_Resume_9a3ffcdd.pdf',
+  resume: './assets/Md_Musfiqur_Rahman_Khan_Resume.pdf',
   about:
     'B.Sc. in Civil Engineering from United International University (CGPA 3.79 / 4.00) with a foundation in structural and geotechnical design, using AutoCAD, ETABS, SAP2000, and PLAXIS 2D and 3D. I completed a final year design project on integrated pile foundation design for a (G+6) storey residential building based on a real soil report from Diabari, Uttara, Dhaka, and gained practical site exposure through an engineering consultancy internship and visits to industrial and construction sites. As Founding President of the ASCE Student Chapter at UIU, I bring proven experience in team coordination, academic mentoring, client communication, and organizing technical programs.',
   services: [
@@ -312,7 +312,7 @@ window.PORTFOLIO = {
   credentials: [
     {
       title: 'Download Full CV (PDF)',
-      url: 'assets/aistudio/Md_Musfiqur_Rahman_Khan_Resume_9a3ffcdd.pdf'
+      url: './assets/Md_Musfiqur_Rahman_Khan_Resume.pdf'
     },
     {
       title: 'Email: mdmusfiqurrkhan@gmail.com',

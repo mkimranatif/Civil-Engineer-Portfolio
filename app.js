@@ -106,7 +106,7 @@
   if (descMeta) descMeta.content = c.intro || '';
 
   const alternate = new URLSearchParams(location.search).get('portrait') === '2';
-  const portrait = safeUrl(alternate ? c.alternatePortrait : c.portrait, true) || '/src/assets/images/musfiqur_studio_portrait_1798662954773.jpg';
+  const portrait = safeUrl(alternate ? c.alternatePortrait : c.portrait, true) || './assets/musfiqur_portrait.jpg';
 
   ['hero-photo', 'about-photo'].forEach((id) => {
     const img = $(id);
